@@ -35,8 +35,6 @@ data-Project3/
 ├── scripts/
 │   ├── download_cifar10.py        # 数据集下载 / 重建 / 校验
 │   └── compare_runs.py            # 汇总所有实验，生成对比表与柱状图
-├── docs/
-│   └── 实验记录.md                # 每次改进：改了什么、为什么、结果如何
 ├── cifar10.py                     # 数据集加载统一入口（训练/评估都从这里导入）
 ├── train.py                       # 训练 / 评估主脚本
 ├── gradcam.py                     # Grad-CAM 可解释性可视化
@@ -115,5 +113,4 @@ python scripts/compare_runs.py
 
 每个实验在 `runs/<run-name>/` 下保存配置、日志、曲线、混淆矩阵、
 每类准确率、误分类样本、`metrics.json` 与 `best.pt`。
-各次改进的动机与结果记录在 [`docs/实验记录.md`](docs/实验记录.md)。
 `--threads 12` 为实测最优。

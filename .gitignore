@@ -12,6 +12,9 @@ checkpoints/
 当代人工智能作业三.pdf
 report.md
 
+# 本地实验记录（不入库）
+docs/
+
 # Python
 __pycache__/
 *.py[cod]
