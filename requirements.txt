@@ -1,0 +1,17 @@
+# 运行环境依赖（Python 3.10，CPU 版 PyTorch）
+#
+# 安装命令（清华 PyPI 镜像 + PyTorch 官方 CPU 源）：
+#   pip install -r requirements.txt \
+#       --index-url https://pypi.tuna.tsinghua.edu.cn/simple \
+#       --extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+
+numpy>=2.0
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.3
+tqdm>=4.66
+pillow>=10
+pyarrow>=17

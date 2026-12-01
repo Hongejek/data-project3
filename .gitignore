@@ -1,0 +1,24 @@
+# 数据集与下载缓存（体积大，不入库）
+data/
+
+# 实验输出（曲线、权重、日志、指标）
+runs/
+checkpoints/
+*.pth
+*.pt
+*.onnx
+
+# 课程材料与实验报告（暂不入库）
+当代人工智能作业三.pdf
+report.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
