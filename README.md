@@ -40,6 +40,7 @@ data-Project3/
 ├── cifar10.py                     # 数据集加载统一入口（训练/评估都从这里导入）
 ├── train.py                       # 训练 / 评估主脚本
 ├── gradcam.py                     # Grad-CAM 可解释性可视化
+├── predict.py                     # 用训练好的模型识别单张图片
 ├── env.sh                         # source 后激活 conda 环境
 ├── requirements.txt               # 依赖清单
 ├── .gitignore
@@ -115,19 +116,4 @@ python scripts/compare_runs.py
 每个实验在 `runs/<run-name>/` 下保存配置、日志、曲线、混淆矩阵、
 每类准确率、误分类样本、`metrics.json` 与 `best.pt`。
 各次改进的动机与结果记录在 [`docs/实验记录.md`](docs/实验记录.md)。
-`--threads 12` 为实测最优（22 线程会因 OpenMP 超订反而慢约 4 倍）。
-
-## 7. 作业要求
-
-1. 设计 CNN（BatchNorm / Dropout / 数据增强），从训练集划出验证集调参；
-2. 训练过程可视化（loss / accuracy 曲线），学习率调度、早停；
-3. 测试集评估：总准确率、每类准确率、混淆矩阵；
-4. 误分类样本分析与 Grad-CAM 等可解释性可视化；
-5. 加分项：对比不同架构（如 ResNet 微调）、不同数据增强策略。
-
-## 8. 备注
-
-- CPU 训练：建议先用小模型 + 较小 epoch 数跑通全流程，再按时间预算扩大规模；
-  `torch.set_num_threads()` 默认按物理核数（11）设置线程数，可按需调整。
-- 数据集来源：CIFAR-10 官方数据集，经
-  `uoft-cs/cifar10` 镜像获取并转换为 `cifar-10-batches-py` 格式。
+`--threads 12` 为实测最优。
